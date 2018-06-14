@@ -5,4 +5,6 @@ As one can imagine, keeping all these clients updated to the same features set, 
 
 So within the Infinspan community there an ongoing discussion around the following question:
 
-Can we design an architecture/framework/development-environment that can save effort to the clients development? 
+_Can we design an architecture/framework/development-environment that can save effort to the clients development?_
+
+ 
